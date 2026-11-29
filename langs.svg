@@ -8,26 +8,26 @@
 <rect x="170" y="70" width="340.00" height="9" fill="#d4d4d4"/>
 <text x="525.00" y="79.00" fill="#d4d4d4" font-size="10" font-weight="normal">1,034,067 B</text>
 <text x="650.00" y="79.00" fill="#777777" font-size="10" font-weight="normal">5 repos</text>
-<text x="24.00" y="100.00" fill="#d4d4d4" font-size="11" font-weight="normal">HTML</text>
+<text x="24.00" y="100.00" fill="#d4d4d4" font-size="11" font-weight="normal">Python</text>
 <rect x="170" y="90" width="340" height="9" fill="#333333"/>
-<rect x="170" y="90" width="47.75" height="9" fill="#d4d4d4"/>
-<text x="525.00" y="99.00" fill="#d4d4d4" font-size="10" font-weight="normal">145,225 B</text>
-<text x="650.00" y="99.00" fill="#777777" font-size="10" font-weight="normal">3 repos</text>
-<text x="24.00" y="120.00" fill="#d4d4d4" font-size="11" font-weight="normal">TypeScript</text>
+<rect x="170" y="90" width="52.58" height="9" fill="#d4d4d4"/>
+<text x="525.00" y="99.00" fill="#d4d4d4" font-size="10" font-weight="normal">159,919 B</text>
+<text x="650.00" y="99.00" fill="#777777" font-size="10" font-weight="normal">2 repos</text>
+<text x="24.00" y="120.00" fill="#d4d4d4" font-size="11" font-weight="normal">HTML</text>
 <rect x="170" y="110" width="340" height="9" fill="#333333"/>
-<rect x="170" y="110" width="35.55" height="9" fill="#d4d4d4"/>
-<text x="525.00" y="119.00" fill="#d4d4d4" font-size="10" font-weight="normal">108,127 B</text>
+<rect x="170" y="110" width="47.75" height="9" fill="#d4d4d4"/>
+<text x="525.00" y="119.00" fill="#d4d4d4" font-size="10" font-weight="normal">145,225 B</text>
 <text x="650.00" y="119.00" fill="#777777" font-size="10" font-weight="normal">3 repos</text>
-<text x="24.00" y="140.00" fill="#d4d4d4" font-size="11" font-weight="normal">CSS</text>
+<text x="24.00" y="140.00" fill="#d4d4d4" font-size="11" font-weight="normal">TypeScript</text>
 <rect x="170" y="130" width="340" height="9" fill="#333333"/>
-<rect x="170" y="130" width="20.84" height="9" fill="#d4d4d4"/>
-<text x="525.00" y="139.00" fill="#d4d4d4" font-size="10" font-weight="normal">63,392 B</text>
-<text x="650.00" y="139.00" fill="#777777" font-size="10" font-weight="normal">6 repos</text>
-<text x="24.00" y="160.00" fill="#d4d4d4" font-size="11" font-weight="normal">Python</text>
+<rect x="170" y="130" width="35.55" height="9" fill="#d4d4d4"/>
+<text x="525.00" y="139.00" fill="#d4d4d4" font-size="10" font-weight="normal">108,127 B</text>
+<text x="650.00" y="139.00" fill="#777777" font-size="10" font-weight="normal">3 repos</text>
+<text x="24.00" y="160.00" fill="#d4d4d4" font-size="11" font-weight="normal">CSS</text>
 <rect x="170" y="150" width="340" height="9" fill="#333333"/>
-<rect x="170" y="150" width="8.54" height="9" fill="#d4d4d4"/>
-<text x="525.00" y="159.00" fill="#d4d4d4" font-size="10" font-weight="normal">25,981 B</text>
-<text x="650.00" y="159.00" fill="#777777" font-size="10" font-weight="normal">1 repos</text>
+<rect x="170" y="150" width="20.84" height="9" fill="#d4d4d4"/>
+<text x="525.00" y="159.00" fill="#d4d4d4" font-size="10" font-weight="normal">63,392 B</text>
+<text x="650.00" y="159.00" fill="#777777" font-size="10" font-weight="normal">6 repos</text>
 <text x="24.00" y="180.00" fill="#d4d4d4" font-size="11" font-weight="normal">Shell</text>
 <rect x="170" y="170" width="340" height="9" fill="#333333"/>
 <rect x="170" y="170" width="0.48" height="9" fill="#d4d4d4"/>
