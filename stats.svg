@@ -2,7 +2,7 @@
 <rect width="760" height="142" fill="#0b0b0b"/>
 <g font-family="JetBrains Mono,DejaVu Sans Mono,monospace" font-size="12">
 <text x="24.00" y="27.00" fill="#777777" font-size="11" font-weight="normal">CONTRIBUTIONS / LAST 365 UTC DAYS</text>
-<text x="24.00" y="80.00" fill="#d4d4d4" font-size="42" font-weight="bold">287</text>
+<text x="24.00" y="80.00" fill="#d4d4d4" font-size="42" font-weight="bold">290</text>
 <text x="26.00" y="104.00" fill="#777777" font-size="10" font-weight="normal">2025-12-06  →  2026-12-05</text>
 <rect x="318.43" y="104.50" width="6.91" height="1.50" fill="#d4d4d4"/>
 <rect x="416.40" y="104.50" width="6.91" height="1.50" fill="#d4d4d4"/>
@@ -26,7 +26,7 @@
 <rect x="674.66" y="88.00" width="6.91" height="18.00" fill="#d4d4d4"/>
 <rect x="710.28" y="68.50" width="6.91" height="37.50" fill="#d4d4d4"/>
 <rect x="719.19" y="73.00" width="6.91" height="33.00" fill="#d4d4d4"/>
-<rect x="728.09" y="77.50" width="6.91" height="28.50" fill="#d4d4d4"/>
+<rect x="728.09" y="73.00" width="6.91" height="33.00" fill="#d4d4d4"/>
 <text x="265.00" y="125.00" fill="#777777" font-size="9" font-weight="normal">WEEKLY TOTALS</text>
 <text x="735.00" y="125.00" fill="#777777" font-size="9" font-weight="normal">44</text>
 </g>
