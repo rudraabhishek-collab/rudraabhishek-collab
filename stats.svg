@@ -2,34 +2,34 @@
 <rect width="760" height="142" fill="#0b0b0b"/>
 <g font-family="JetBrains Mono,DejaVu Sans Mono,monospace" font-size="12">
 <text x="24.00" y="27.00" fill="#777777" font-size="11" font-weight="normal">CONTRIBUTIONS / LAST 365 UTC DAYS</text>
-<text x="24.00" y="80.00" fill="#d4d4d4" font-size="42" font-weight="bold">482</text>
-<text x="26.00" y="104.00" fill="#777777" font-size="10" font-weight="normal">2025-12-30  →  2026-12-29</text>
+<text x="24.00" y="80.00" fill="#d4d4d4" font-size="42" font-weight="bold">487</text>
+<text x="26.00" y="104.00" fill="#777777" font-size="10" font-weight="normal">2025-12-31  →  2026-12-30</text>
 <rect x="282.81" y="105.00" width="6.91" height="1.00" fill="#d4d4d4"/>
 <rect x="389.68" y="105.00" width="6.91" height="1.00" fill="#d4d4d4"/>
-<rect x="407.49" y="104.48" width="6.91" height="1.52" fill="#d4d4d4"/>
-<rect x="478.74" y="104.86" width="6.91" height="1.14" fill="#d4d4d4"/>
-<rect x="487.64" y="104.86" width="6.91" height="1.14" fill="#d4d4d4"/>
-<rect x="514.36" y="102.97" width="6.91" height="3.03" fill="#d4d4d4"/>
-<rect x="523.26" y="81.72" width="6.91" height="24.28" fill="#d4d4d4"/>
-<rect x="532.17" y="102.21" width="6.91" height="3.79" fill="#d4d4d4"/>
-<rect x="541.08" y="97.66" width="6.91" height="8.34" fill="#d4d4d4"/>
-<rect x="549.98" y="102.59" width="6.91" height="3.41" fill="#d4d4d4"/>
-<rect x="558.89" y="86.66" width="6.91" height="19.34" fill="#d4d4d4"/>
-<rect x="567.79" y="104.48" width="6.91" height="1.52" fill="#d4d4d4"/>
-<rect x="576.70" y="101.45" width="6.91" height="4.55" fill="#d4d4d4"/>
+<rect x="407.49" y="104.52" width="6.91" height="1.48" fill="#d4d4d4"/>
+<rect x="478.74" y="104.89" width="6.91" height="1.11" fill="#d4d4d4"/>
+<rect x="487.64" y="104.89" width="6.91" height="1.11" fill="#d4d4d4"/>
+<rect x="514.36" y="101.55" width="6.91" height="4.45" fill="#d4d4d4"/>
+<rect x="523.26" y="80.79" width="6.91" height="25.21" fill="#d4d4d4"/>
+<rect x="532.17" y="104.52" width="6.91" height="1.48" fill="#d4d4d4"/>
+<rect x="541.08" y="98.58" width="6.91" height="7.42" fill="#d4d4d4"/>
+<rect x="549.98" y="102.66" width="6.91" height="3.34" fill="#d4d4d4"/>
+<rect x="558.89" y="87.09" width="6.91" height="18.91" fill="#d4d4d4"/>
+<rect x="567.79" y="100.44" width="6.91" height="5.56" fill="#d4d4d4"/>
+<rect x="576.70" y="105.00" width="6.91" height="1.00" fill="#d4d4d4"/>
 <rect x="585.60" y="105.00" width="6.91" height="1.00" fill="#d4d4d4"/>
-<rect x="603.42" y="104.10" width="6.91" height="1.90" fill="#d4d4d4"/>
-<rect x="621.23" y="104.48" width="6.91" height="1.52" fill="#d4d4d4"/>
-<rect x="630.13" y="105.00" width="6.91" height="1.00" fill="#d4d4d4"/>
-<rect x="639.04" y="99.93" width="6.91" height="6.07" fill="#d4d4d4"/>
-<rect x="674.66" y="103.72" width="6.91" height="2.28" fill="#d4d4d4"/>
-<rect x="683.57" y="95.76" width="6.91" height="10.24" fill="#d4d4d4"/>
-<rect x="692.47" y="92.34" width="6.91" height="13.66" fill="#d4d4d4"/>
-<rect x="701.38" y="104.10" width="6.91" height="1.90" fill="#d4d4d4"/>
-<rect x="710.28" y="103.34" width="6.91" height="2.66" fill="#d4d4d4"/>
+<rect x="603.42" y="104.15" width="6.91" height="1.85" fill="#d4d4d4"/>
+<rect x="621.23" y="104.52" width="6.91" height="1.48" fill="#d4d4d4"/>
+<rect x="630.13" y="104.89" width="6.91" height="1.11" fill="#d4d4d4"/>
+<rect x="639.04" y="100.44" width="6.91" height="5.56" fill="#d4d4d4"/>
+<rect x="674.66" y="103.78" width="6.91" height="2.22" fill="#d4d4d4"/>
+<rect x="683.57" y="92.28" width="6.91" height="13.72" fill="#d4d4d4"/>
+<rect x="692.47" y="96.36" width="6.91" height="9.64" fill="#d4d4d4"/>
+<rect x="701.38" y="103.78" width="6.91" height="2.22" fill="#d4d4d4"/>
+<rect x="710.28" y="103.03" width="6.91" height="2.97" fill="#d4d4d4"/>
 <rect x="719.19" y="40.00" width="6.91" height="66.00" fill="#d4d4d4"/>
-<rect x="728.09" y="103.72" width="6.91" height="2.28" fill="#d4d4d4"/>
+<rect x="728.09" y="104.15" width="6.91" height="1.85" fill="#d4d4d4"/>
 <text x="265.00" y="125.00" fill="#777777" font-size="9" font-weight="normal">WEEKLY TOTALS</text>
-<text x="735.00" y="125.00" fill="#777777" font-size="9" font-weight="normal">174</text>
+<text x="735.00" y="125.00" fill="#777777" font-size="9" font-weight="normal">178</text>
 </g>
 </svg>
