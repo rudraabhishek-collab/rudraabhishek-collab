@@ -2,33 +2,35 @@
 <rect width="760" height="142" fill="#0b0b0b"/>
 <g font-family="JetBrains Mono,DejaVu Sans Mono,monospace" font-size="12">
 <text x="24.00" y="27.00" fill="#777777" font-size="11" font-weight="normal">CONTRIBUTIONS / LAST 365 UTC DAYS</text>
-<text x="24.00" y="80.00" fill="#d4d4d4" font-size="42" font-weight="bold">502</text>
-<text x="26.00" y="104.00" fill="#777777" font-size="10" font-weight="normal">2026-01-01  →  2026-12-31</text>
+<text x="24.00" y="80.00" fill="#d4d4d4" font-size="42" font-weight="bold">505</text>
+<text x="26.00" y="104.00" fill="#777777" font-size="10" font-weight="normal">2026-01-02  →  2027-01-01</text>
 <rect x="282.81" y="105.00" width="6.91" height="1.00" fill="#d4d4d4"/>
-<rect x="389.68" y="105.00" width="6.91" height="1.00" fill="#d4d4d4"/>
-<rect x="407.49" y="104.55" width="6.91" height="1.45" fill="#d4d4d4"/>
-<rect x="478.74" y="104.91" width="6.91" height="1.09" fill="#d4d4d4"/>
-<rect x="487.64" y="104.91" width="6.91" height="1.09" fill="#d4d4d4"/>
-<rect x="514.36" y="95.12" width="6.91" height="10.88" fill="#d4d4d4"/>
-<rect x="523.26" y="87.14" width="6.91" height="18.86" fill="#d4d4d4"/>
-<rect x="532.17" y="105.00" width="6.91" height="1.00" fill="#d4d4d4"/>
-<rect x="541.08" y="98.38" width="6.91" height="7.62" fill="#d4d4d4"/>
-<rect x="549.98" y="100.20" width="6.91" height="5.80" fill="#d4d4d4"/>
-<rect x="558.89" y="89.68" width="6.91" height="16.32" fill="#d4d4d4"/>
-<rect x="567.79" y="100.92" width="6.91" height="5.08" fill="#d4d4d4"/>
+<rect x="389.68" y="104.78" width="6.91" height="1.22" fill="#d4d4d4"/>
+<rect x="398.58" y="104.78" width="6.91" height="1.22" fill="#d4d4d4"/>
+<rect x="407.49" y="104.78" width="6.91" height="1.22" fill="#d4d4d4"/>
+<rect x="469.83" y="105.00" width="6.91" height="1.00" fill="#d4d4d4"/>
+<rect x="478.74" y="104.78" width="6.91" height="1.22" fill="#d4d4d4"/>
+<rect x="487.64" y="104.17" width="6.91" height="1.83" fill="#d4d4d4"/>
+<rect x="514.36" y="80.33" width="6.91" height="25.67" fill="#d4d4d4"/>
+<rect x="523.26" y="81.56" width="6.91" height="24.44" fill="#d4d4d4"/>
+<rect x="532.17" y="104.17" width="6.91" height="1.83" fill="#d4d4d4"/>
+<rect x="541.08" y="92.56" width="6.91" height="13.44" fill="#d4d4d4"/>
+<rect x="549.98" y="87.06" width="6.91" height="18.94" fill="#d4d4d4"/>
+<rect x="558.89" y="88.89" width="6.91" height="17.11" fill="#d4d4d4"/>
+<rect x="567.79" y="97.44" width="6.91" height="8.56" fill="#d4d4d4"/>
 <rect x="585.60" y="105.00" width="6.91" height="1.00" fill="#d4d4d4"/>
-<rect x="594.51" y="104.19" width="6.91" height="1.81" fill="#d4d4d4"/>
-<rect x="621.23" y="104.55" width="6.91" height="1.45" fill="#d4d4d4"/>
-<rect x="630.13" y="104.55" width="6.91" height="1.45" fill="#d4d4d4"/>
-<rect x="639.04" y="100.92" width="6.91" height="5.08" fill="#d4d4d4"/>
-<rect x="674.66" y="101.29" width="6.91" height="4.71" fill="#d4d4d4"/>
-<rect x="683.57" y="95.12" width="6.91" height="10.88" fill="#d4d4d4"/>
-<rect x="692.47" y="96.57" width="6.91" height="9.43" fill="#d4d4d4"/>
-<rect x="701.38" y="103.46" width="6.91" height="2.54" fill="#d4d4d4"/>
-<rect x="710.28" y="103.10" width="6.91" height="2.90" fill="#d4d4d4"/>
+<rect x="594.51" y="102.94" width="6.91" height="3.06" fill="#d4d4d4"/>
+<rect x="621.23" y="103.56" width="6.91" height="2.44" fill="#d4d4d4"/>
+<rect x="630.13" y="102.94" width="6.91" height="3.06" fill="#d4d4d4"/>
+<rect x="639.04" y="98.06" width="6.91" height="7.94" fill="#d4d4d4"/>
+<rect x="674.66" y="90.72" width="6.91" height="15.28" fill="#d4d4d4"/>
+<rect x="683.57" y="92.56" width="6.91" height="13.44" fill="#d4d4d4"/>
+<rect x="692.47" y="92.56" width="6.91" height="13.44" fill="#d4d4d4"/>
+<rect x="701.38" y="101.72" width="6.91" height="4.28" fill="#d4d4d4"/>
+<rect x="710.28" y="46.72" width="6.91" height="59.28" fill="#d4d4d4"/>
 <rect x="719.19" y="40.00" width="6.91" height="66.00" fill="#d4d4d4"/>
-<rect x="728.09" y="100.56" width="6.91" height="5.44" fill="#d4d4d4"/>
+<rect x="728.09" y="104.17" width="6.91" height="1.83" fill="#d4d4d4"/>
 <text x="265.00" y="125.00" fill="#777777" font-size="9" font-weight="normal">WEEKLY TOTALS</text>
-<text x="735.00" y="125.00" fill="#777777" font-size="9" font-weight="normal">182</text>
+<text x="735.00" y="125.00" fill="#777777" font-size="9" font-weight="normal">108</text>
 </g>
 </svg>
